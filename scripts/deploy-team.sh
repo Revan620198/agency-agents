@@ -71,7 +71,15 @@ PASSTHRU=()
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --group)   FILTER_GROUPS="${2:?'--group requires a value'}"; shift 2 ;;
-    --tool)    PASSTHRU+=(--tool "${2:?'--tool requires a value'}"); shift 2 ;;
+    # Value-taking install.sh flags must consume their argument here, or it
+    # falls through to the positional branch and is misread as the runbook name.
+    --tool|--path|--jobs)
+               PASSTHRU+=("$1" "${2:?"$1 requires a value"}"); shift 2 ;;
+    # Selection is owned by the roster; these would fight it.
+    --division|--agent|--agents-file)
+               err "$1 is not supported here — deploy-team.sh selects agents from the runbook roster."
+               err "use ./scripts/install.sh directly for manual selection."
+               exit 1 ;;
     --dry-run) DRY_RUN=true; shift ;;
     --show)    SHOW_ONLY=true; shift ;;
     --list)
