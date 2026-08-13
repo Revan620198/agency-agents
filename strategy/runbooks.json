@@ -170,6 +170,101 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "agentic-product-studio",
+      "title": "Agentic Product Studio",
+      "mode": "NEXUS-Full",
+      "duration": "standing",
+      "summary": "A standing, always-on team for a small studio shipping developer-facing software — cross-platform desktop apps, MCP servers, agent tooling, and media pipelines.",
+      "doc": "strategy/runbooks/scenario-agentic-product-studio.md",
+      "roster": [
+        {
+          "group": "Command",
+          "activation": "always",
+          "agents": [
+            "agents-orchestrator",
+            "specialized-chief-of-staff",
+            "project-manager-senior",
+            "product-sprint-prioritizer"
+          ]
+        },
+        {
+          "group": "Core Engineering",
+          "activation": "always",
+          "agents": [
+            "engineering-software-architect",
+            "engineering-desktop-app-engineer",
+            "engineering-frontend-developer",
+            "engineering-senior-developer",
+            "engineering-minimal-change-engineer",
+            "engineering-code-reviewer",
+            "engineering-git-workflow-master"
+          ]
+        },
+        {
+          "group": "Quality Gate",
+          "activation": "always",
+          "agents": [
+            "testing-test-automation-engineer",
+            "testing-evidence-collector",
+            "testing-reality-checker",
+            "testing-test-results-analyzer"
+          ]
+        },
+        {
+          "group": "Agent & Tooling Infrastructure",
+          "activation": "always",
+          "agents": [
+            "specialized-mcp-builder",
+            "engineering-multi-agent-systems-architect",
+            "engineering-prompt-engineer",
+            "engineering-developer-tooling-engineer",
+            "lsp-index-engineer"
+          ]
+        },
+        {
+          "group": "Codebase Intelligence",
+          "activation": "as needed",
+          "agents": [
+            "specialized-codebase-archaeologist",
+            "engineering-codebase-onboarding-engineer"
+          ]
+        },
+        {
+          "group": "Design System",
+          "activation": "UI changes",
+          "agents": [
+            "design-ux-architect",
+            "design-ui-designer",
+            "design-ui-finish-gate-reviewer",
+            "testing-accessibility-auditor"
+          ]
+        },
+        {
+          "group": "Media Pipeline",
+          "activation": "as needed",
+          "agents": [
+            "engineering-video-streaming-engineer",
+            "design-visual-storyteller",
+            "design-image-prompt-engineer",
+            "marketing-video-optimization-specialist"
+          ]
+        },
+        {
+          "group": "Hardening & Release",
+          "activation": "pre-release",
+          "agents": [
+            "security-appsec-engineer",
+            "security-secrets-credential-engineer",
+            "security-ai-generated-code-auditor",
+            "testing-performance-benchmarker",
+            "engineering-devops-automator",
+            "engineering-sre",
+            "engineering-technical-writer"
+          ]
+        }
+      ]
     }
   ]
 }

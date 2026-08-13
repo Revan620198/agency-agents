@@ -15,6 +15,20 @@
 | Build a complete product from scratch | **NEXUS-Full** | All | 12-24 weeks |
 | Build a feature or MVP | **NEXUS-Sprint** | 15-25 | 2-6 weeks |
 | Do a specific task (bug fix, campaign, audit) | **NEXUS-Micro** | 5-10 | 1-5 days |
+| Keep a standing team resident, no end date | **NEXUS-Full** | 37 | ongoing |
+
+---
+
+## 📦 Step 0: Install the Team
+
+The activation prompts below assume the agents are already installed in your tool. Deploy a runbook's whole roster in one command:
+
+```bash
+./scripts/deploy-team.sh --list                  # every available team
+./scripts/deploy-team.sh agentic-product-studio  # install all 37
+```
+
+Add `--tool cursor` to target a specific tool, `--group "Command,Quality Gate"` for one cell, or `--dry-run` to preview.
 
 ---
 
@@ -138,6 +152,7 @@ Evidence Collector verifies improvements.
 | **Enterprise Feature Runbook** | Enterprise feature development | `strategy/runbooks/scenario-enterprise-feature.md` |
 | **Marketing Campaign Runbook** | Multi-channel campaign | `strategy/runbooks/scenario-marketing-campaign.md` |
 | **Incident Response Runbook** | Production incident handling | `strategy/runbooks/scenario-incident-response.md` |
+| **Agentic Product Studio Runbook** | Standing team for a dev-tools studio | `strategy/runbooks/scenario-agentic-product-studio.md` |
 
 ---
 
