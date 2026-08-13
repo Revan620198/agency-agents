@@ -101,6 +101,18 @@ Browse the agents below and copy/adapt the ones you need!
 ./scripts/install.sh --tool opencode --division engineering --dry-run
 ```
 
+**Deploy a whole pre-built team** (a NEXUS runbook roster, installed in one command):
+
+```bash
+./scripts/deploy-team.sh --list                          # see every runbook team
+./scripts/deploy-team.sh agentic-product-studio          # standing dev-tools studio (37 agents)
+./scripts/deploy-team.sh startup-mvp --tool cursor       # MVP build team (18 agents)
+./scripts/deploy-team.sh agentic-product-studio --group "Command,Quality Gate"
+./scripts/deploy-team.sh incident-response --dry-run
+```
+
+Runbook rosters live in [`strategy/runbooks.json`](strategy/runbooks.json) and reference agents by filename stem, while `install.sh` selects by the slugified `name:` frontmatter — the two disagree for most of the corpus. `deploy-team.sh` translates between them and fails loudly on any roster entry that no longer resolves, so a team either installs completely or tells you what broke.
+
 > **OpenCode note:** OpenCode's runtime currently registers only ~119 agents and silently drops the rest ([upstream bug](https://github.com/anomalyco/opencode/issues/27988)). Installing a subset with `--division` keeps you under that limit. The installer warns you when a selection would exceed it.
 
 See the [Multi-Tool Integrations](#-multi-tool-integrations) section below for full details.
