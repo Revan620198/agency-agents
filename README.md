@@ -429,11 +429,12 @@ The unique specialists who don't fit in a box.
 
 ### 💵 Finance Division
 
-Accounting, financial analysis, tax strategy, and investment research specialists.
+Accounting, financial analysis, tax strategy, investment research, and market analysis specialists.
 
 | Agent | Specialty | When to Use |
 |-------|-----------|-------------|
 | 📒 [Bookkeeper & Controller](finance/finance-bookkeeper-controller.md) | Month-end close, reconciliation, GAAP compliance, internal controls | Day-to-day accounting operations, audit readiness, financial record-keeping |
+| 📉 [Crypto Market Analyst](finance/finance-crypto-market-analyst.md) | Intraday condition analysis, overbought/oversold scoring, regime classification | Reading whether a 15-minute crypto market is stretched rich or cheap, with confidence and invalidation |
 | 📊 [Financial Analyst](finance/finance-financial-analyst.md) | Financial modeling, forecasting, scenario analysis, decision support | Three-statement models, variance analysis, data-driven business intelligence |
 | 📈 [FP&A Analyst](finance/finance-fpa-analyst.md) | Budgeting, rolling forecasts, variance analysis, business reviews | Annual operating plans, monthly business reviews, strategic resource allocation |
 | 🔍 [Investment Researcher](finance/finance-investment-researcher.md) | Due diligence, portfolio analysis, asset valuation, equity research | Investment thesis development, risk assessment, market research |
