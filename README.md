@@ -276,6 +276,7 @@ Growing your audience, one authentic interaction at a time.
 | 📧 [Email Marketing Strategist](marketing/marketing-email-strategist.md) | Lifecycle email & deliverability | CRM campaigns, automation, segmentation |
 | 📡 [Multi-Platform Publisher](marketing/marketing-multi-platform-publisher.md) | One-click Chinese multi-platform publishing | Routing one article to 知乎/小红书/CSDN/B站/公众号/掘金 |
 | 📣 [PR & Communications Manager](marketing/marketing-pr-communications-manager.md) | PR, media relations & crisis comms | Press releases, thought leadership, reputation |
+| 🤖 [Promotion Bot Operator](marketing/marketing-promotion-bot-operator.md) | Automated promotion bots, approval queues & rate limits | Running always-on promotion without getting accounts banned or domains blocklisted |
 
 ### 📊 Product Division
 
